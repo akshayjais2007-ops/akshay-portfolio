@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://akshay-portfolio-five-omega.vercel.app"),
   title: "Akshay Jaiswal — Full-Stack Engineer & Creative Developer",
   description:
     "Interactive illustrated portfolio of Akshay Jaiswal — founder of Aakar Studio, building 3D web experiences, AI tools, and fast full-stack apps.",
