@@ -130,7 +130,7 @@ To customize projects, bio, skills, or links, edit **`src/config/portfolio.ts`**
 ## 📬 Connect
 
 - **Live Portfolio:** [akshay-portfolio-five-omega.vercel.app](https://akshay-portfolio-five-omega.vercel.app/)
-- **Agency:** [Aakar Studio 3D](https://aakar-studio-3d.vercel.app)
+- **Agency:** [Aakar Studio 3D](https://aakar-studio.vercel.app)
 - **GitHub:** [github.com/akshayjais2007-ops](https://github.com/akshayjais2007-ops)
 - **LinkedIn:** [linkedin.com/in/akshayjais](https://www.linkedin.com/in/akshayjais/)
 - **Email:** `akshayjais2007@gmail.com`

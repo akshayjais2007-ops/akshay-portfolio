@@ -44,7 +44,7 @@ export const PROFILE = {
   githubUsername: "akshayjais2007-ops",
   github: "https://github.com/akshayjais2007-ops",
   linkedin: "https://www.linkedin.com/in/akshayjais/",
-  agencyUrl: "https://aakar-studio-3d.vercel.app",
+  agencyUrl: "https://aakar-studio.vercel.app",
 };
 
 export const PROJECTS: ProjectItem[] = [
@@ -59,7 +59,7 @@ export const PROJECTS: ProjectItem[] = [
     stack: ["Next.js 16", "Three.js", "GSAP", "Blender", "TypeScript"],
     accent: "#2563eb",
     tilt: "md:-rotate-2",
-    liveUrl: "https://aakar-studio-3d.vercel.app",
+    liveUrl: "https://aakar-studio.vercel.app",
     githubUrl: "https://github.com/akshayjais2007-ops/aakar-studio-3d",
   },
   {
